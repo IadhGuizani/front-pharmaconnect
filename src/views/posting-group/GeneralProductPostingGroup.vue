@@ -1,0 +1,30 @@
+<template>
+
+    <b-overlay :show="showLoading" spinner-variant="primary">
+
+        <List :componentName="$options.entity" :onlyListComponent="true"/>
+
+    </b-overlay>
+</template>
+
+<script>
+
+import List from '@/views/components/list/List.vue';
+
+export default {
+    name: 'GeneralProductPostingGroupList',
+    entity: 'GeneralProductPostingGroup',
+    components: {
+        List
+    },
+    data() {
+        return {
+            showLoading: false,
+        }
+    },
+}
+</script>
+
+<style lang="scss" scoped>
+/* No longer using v-select, so import removed. */
+</style>
